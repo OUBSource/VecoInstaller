@@ -1,2 +1,2 @@
 # VecoInstaller
-Veco Installer - Install AI
+Veco Installer - AI-Installer
